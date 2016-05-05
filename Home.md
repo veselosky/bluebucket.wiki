@@ -4,4 +4,4 @@ This wiki documentation is meant for developers working on Blue Bucket. We'll cr
 
 * [Product Feature Roadmap](https://github.com/veselosky/bluebucket/blob/master/content/product-feature-roadmap.md)
 * [Process Architecture & Workflows](https://github.com/veselosky/bluebucket/blob/master/content/architecture-process.md)
-* TODO Information Architecture & UX
+* [Information Architecture & UX](https://github.com/veselosky/bluebucket/blob/master/content/ia-ux.md)
